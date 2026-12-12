@@ -77,6 +77,18 @@ git commit -m "chore(cycle4): reach 90% branch coverage"
 
 ---
 
+## 👥 Team & Roles
+
+| Role | Member | Work |
+|---|---|---|
+| Student A | Shafqat Ali (@ShafqatWarraich) | Cycle 1 RED: wallet tests |
+| Student B | Muhammad Zain Qureshi (@zaynnqureshi17) | Cycle 1 GREEN: wallet logic. Cycle 2 RED: repository tests and fixtures |
+| Student C | Done by Muhammad Zain Qureshi (@zaynnqureshi17) | Cycle 2 GREEN: `WalletRepository`. Cycle 3 RED: mocked service tests |
+
+Cycle 3 GREEN (`PaymentService`) and Cycle 4 (coverage gate, 100% branch coverage) were also completed by Muhammad Zain Qureshi.
+
+---
+
 ## 🏆 Submission
 
 When completed:
